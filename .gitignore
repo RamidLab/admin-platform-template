@@ -1,0 +1,17 @@
+# 模板族伞形仓库只跟踪自身说明、模板族文档、AI 协作资产与子模块 gitlink；运行日志/备份/导出/临时文件一律忽略
+/*
+!/.gitignore
+!/.gitmodules
+!/README.md
+!/AGENTS.md
+!/CLAUDE.md
+!/docs/
+!/.ai/
+/.ai/local/
+/.ai/index/
+!/.claude/
+!/.cursor/
+!/.github/
+!/.workbuddy/
+/.workbuddy/*
+!/.workbuddy/skills/
