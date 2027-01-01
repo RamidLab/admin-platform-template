@@ -6,6 +6,8 @@
 
 模板族以伞形仓库组织：本仓库承载跨仓文档与统一的 AI 协作资产（`.ai/`），三个子模板仓通过 Git 子模块固定在明确版本上。
 
+**第一次使用请先读 [`docs/developer-handbook.md`](docs/developer-handbook.md)**：从总仓拉取全部子模块、跑通三套模板、与 AI 协作开发、改名换域接入真实服务到发布的完整手册与自检清单。
+
 三套模板共用同一个示例域 —— **商品（Product）**：MCP 模板里是 `Product + ProductPrice` 两张表，
 后端模板里是 `apps/demo_module` 的商品 CRUD，前端模板里是 `views/demo/product` 的列表页。
 沿着这一条业务线读三个仓库，就能看到同一个实体在三层各自的标准写法。
@@ -81,7 +83,10 @@ uv run python manage.py runserver      # http://localhost:8000/api
 
 ## 拿这套模板开工
 
-1. **先定规范**：读 [`docs/git-workflow.md`](docs/git-workflow.md) 与 [`docs/template-sync.md`](docs/template-sync.md)，把 `docs/templates/CHANGELOG-header.md` 里的占位仓库地址换成你的实际仓库地址；派生项目继续沿用提交/CHANGELOG/版本/发布与同步规则。
+完整步骤（拉取全部子模版、AI 协作、改名、换域、接真实服务、提测与发布自检）见
+[`docs/developer-handbook.md`](docs/developer-handbook.md)；下面是精简版。
+
+1. **先定规范**：读 [`docs/developer-handbook.md`](docs/developer-handbook.md)、[`docs/git-workflow.md`](docs/git-workflow.md) 与 [`docs/template-sync.md`](docs/template-sync.md)，把 `docs/templates/CHANGELOG-header.md` 里的占位仓库地址换成你的实际仓库地址；派生项目继续沿用提交/CHANGELOG/版本/发布与同步规则。
 2. **复制走**：取需要的目录，删掉 `.git`（`mcp-service-template` 自带 git 历史，按需用 `git init` 重开）；把 `docs/git-workflow.md` 与 `docs/templates/` 一并保留到你的项目文档目录。
 3. **改名**：
    ```bash

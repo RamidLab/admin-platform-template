@@ -1,6 +1,6 @@
 # AGENTS.md — admin-platform-template 模板族伞形指南
 
-本文件是模板族的 AI 协作入口：只保留跨仓库共性、地图与统一约定；详细规范、技能与模板位于根 `.ai/`。三个子模板为独立仓库，以 Git 子模块固定在模板族总仓；进入任一子模板工作前，**以该子目录自己的 `AGENTS.md` 为权威**（`backend/AGENTS.md`、`frontend/AGENTS.md`、`mcp-service-template/AGENTS.md`）。
+本文件是模板族的 AI 协作入口：只保留跨仓库共性、地图与统一约定；详细规范、技能与模板位于根 `.ai/`。三个子模板为独立仓库，以 Git 子模块固定在模板族总仓；进入任一子模板工作前，**以该子目录自己的 `AGENTS.md` 为权威**（`backend/AGENTS.md`、`frontend/AGENTS.md`、`mcp-service-template/AGENTS.md`）。第一次使用本模板族或要派生新平台，先读 [`docs/developer-handbook.md`](docs/developer-handbook.md)（拉取、跑通、AI 协作、改名换域、接真实服务与发布的自检清单）。
 
 **读取协议**：任务开始时按以下读取顺序加载——本文件（入口与约定）→ `.ai/project/`（模板族项目层）→ `.ai/baseline/`（通用基线，按任务路由取规则与技能）→ `.ai/local/preferences.md`（个人本地偏好，若存在）。优先级：安全红线与硬门禁 > 项目层 > 通用基线 > 个人偏好；个人偏好只能改变个人习惯，不得放宽硬约束与验证门禁。规则详见 `.ai/baseline/rules/ai-collaboration.md`。首次接触（`.ai/local/preferences.md` 不存在或为空）时，先按 `.ai/baseline/skills/ai-init/SKILL.md` 的轻量流程初始化，再继续当前任务。对话变长、出现上下文压缩摘要或接手未完成任务时，先读 `.ai/local/current-task.md`（若存在），并可运行 `python .ai/baseline/scripts/context_brief.py` 重建约束与偏好锚点后再动手。
 
